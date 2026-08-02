@@ -1,16 +1,14 @@
 ## Hi there 👋
 
-<!--
-**xvanoven/xvanoven** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am Xander Vanoven, a Senior at the University of Houston.
 
-Here are some ideas to get you started:
+I am currently working towards Data Analytics / Data Science roles and am actively working on my Python and Machine Learning Education.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I am looking to collaborate on interesting projects that have to do with allowing people to save time.
+
+Ask me about classical music or the gym!
+
+You can reach me at the following areas:
+  Formally: xandervanoven@gmail.com
+  Casually: xvanoven@gmail.com
+  LinkedIn: linkedin.com/in/xander-vanoven
